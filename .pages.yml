@@ -1,0 +1,209 @@
+# Blu Geek Machines admin (Pages CMS)
+# Martino logs in at https://app.pagescms.org/ with his GitHub account.
+# First time only, GitHub asks him to approve Pages CMS access to this
+# repository. After that he edits the forms below and taps Save.
+# Saving commits to GitHub and the live website updates by itself.
+# No Supabase. No WordPress hosting payment.
+
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  - name: products
+    label: Products
+    type: file
+    path: content/products.json
+    fields:
+      - name: products
+        label: Products
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Product name
+            type: string
+          - name: id
+            label: Product link name (small letters and dashes only, do not change for old products)
+            type: string
+          - name: category
+            label: Category shown on the card
+            type: string
+          - name: filter
+            label: Filter group
+            type: select
+            options:
+              values:
+                - label: Poultry housing and hatching
+                  value: poultry
+                - label: Feed production
+                  value: feed
+                - label: Processing and agro
+                  value: processing
+          - name: description
+            label: Description
+            type: text
+          - name: features
+            label: Key points (one per line in the list)
+            type: string
+            list: true
+          - name: image
+            label: Main photo
+            type: image
+          - name: image_alt
+            label: Photo description (for Google and screen readers)
+            type: string
+          - name: extra_images
+            label: Extra photos (optional)
+            type: object
+            list: true
+            fields:
+              - name: src
+                label: Photo
+                type: image
+              - name: alt
+                label: Photo description
+                type: string
+          - name: illustrative
+            label: Photo is illustrative (shows "Illustrative photo" label)
+            type: boolean
+          - name: contain
+            label: Show whole photo without cropping
+            type: boolean
+          - name: price_note
+            label: Price note (prices stay on request)
+            type: string
+            default: Current price on request
+          - name: cta_label
+            label: WhatsApp button words
+            type: string
+            default: Request price
+          - name: whatsapp_text
+            label: WhatsApp message the buyer sends
+            type: text
+          - name: status
+            label: Status
+            type: select
+            options:
+              values:
+                - label: Published (shows on website)
+                  value: published
+                - label: Draft (hidden)
+                  value: draft
+
+  - name: blog
+    label: Blog posts
+    type: file
+    path: content/blog.json
+    fields:
+      - name: posts
+        label: Blog posts
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: slug
+            label: Link name (small letters and dashes only, do not change for old posts)
+            type: string
+          - name: category
+            label: Category shown on the post
+            type: string
+          - name: filter
+            label: Filter group
+            type: select
+            options:
+              values:
+                - label: Hatching
+                  value: hatching
+                - label: Poultry housing
+                  value: housing
+                - label: Feed production
+                  value: feed
+          - name: author
+            label: Author
+            type: string
+            default: Blu Geek Machines
+          - name: date
+            label: Date (write it like 2027-01-15)
+            type: string
+          - name: reading_time
+            label: Reading time
+            type: string
+            default: 3 min read
+          - name: excerpt
+            label: Short summary (shows on blog page and Google)
+            type: text
+          - name: image
+            label: Main photo
+            type: image
+          - name: image_alt
+            label: Photo description
+            type: string
+          - name: body_html
+            label: Article body (write normal paragraphs, leave one empty line between paragraphs)
+            type: text
+          - name: cta_title
+            label: WhatsApp box heading at the end
+            type: string
+          - name: cta_text
+            label: WhatsApp box words
+            type: text
+          - name: whatsapp_text
+            label: WhatsApp message the reader sends
+            type: text
+          - name: status
+            label: Status
+            type: select
+            options:
+              values:
+                - label: Published (shows on website)
+                  value: published
+                - label: Draft (hidden)
+                  value: draft
+
+  - name: settings
+    label: Website settings
+    type: file
+    path: content/settings.json
+    fields:
+      - name: business_name
+        label: Business name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: phone_primary_display
+        label: Main phone number (as visitors see it)
+        type: string
+      - name: phone_primary_tel
+        label: Main phone number for calling (start with +234, no spaces)
+        type: string
+      - name: phone_secondary_display
+        label: Second phone number (as visitors see it)
+        type: string
+      - name: phone_secondary_tel
+        label: Second phone number for calling (start with +234, no spaces)
+        type: string
+      - name: whatsapp_number
+        label: WhatsApp number (start with 234, no plus sign, no spaces)
+        type: string
+      - name: address
+        label: Shop address
+        type: text
+      - name: hours
+        label: Opening hours
+        type: string
+      - name: homepage_headline
+        label: Homepage big headline
+        type: string
+      - name: homepage_intro
+        label: Homepage intro words under the headline
+        type: text
+      - name: hero_image
+        label: Homepage hero photo
+        type: image
+      - name: blog_hero_image
+        label: Blog hero photo
+        type: image
