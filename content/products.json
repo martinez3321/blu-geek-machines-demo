@@ -1,0 +1,287 @@
+{
+  "products": [
+    {
+      "id": "incubator",
+      "name": "Poultry incubators",
+      "category": "Hatching",
+      "filter": "poultry",
+      "description": "Automatic egg incubators for farmers who want to hatch on their own schedule instead of depending on outside supply.",
+      "features": [
+        "56 egg capacity",
+        "112 egg capacity",
+        "256 egg capacity"
+      ],
+      "image": "/assets/img/automatic-egg-incubator-machine-with-trays-and-digital-contr-b256c5.jpg",
+      "image_alt": "Automatic egg incubator machine with trays and digital control panel",
+      "extra_images": [],
+      "illustrative": true,
+      "contain": true,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need a poultry incubator. Please send the current price for the 56, 112 and 256 egg sizes.",
+      "status": "published"
+    },
+    {
+      "id": "battery-cages",
+      "name": "Battery cages",
+      "category": "Poultry housing",
+      "filter": "poultry",
+      "description": "Galvanized battery cage systems that keep layer birds organised, make feeding easier and keep eggs cleaner.",
+      "features": [
+        "Multi-tier cage systems",
+        "Sized to your bird capacity",
+        "Installation support available"
+      ],
+      "image": "/assets/img/galvanized-multi-tier-battery-cage-system-for-layer-birds-e9b3df.jpg",
+      "image_alt": "Galvanized multi-tier battery cage system for layer birds",
+      "extra_images": [],
+      "illustrative": true,
+      "contain": false,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need battery cages. Please send the current price and available sizes.",
+      "status": "published"
+    },
+    {
+      "id": "feed-mills",
+      "name": "Feed mills & pellet lines",
+      "category": "Feed production",
+      "filter": "feed",
+      "description": "Complete feed mill and pellet production equipment for farms and feed businesses that want control over feed quality and cost.",
+      "features": [
+        "Feed mill production machinery",
+        "Pellet line equipment",
+        "Capacity matched to your output"
+      ],
+      "image": "/assets/img/feed-mill-and-pellet-production-line-with-hammer-mill-and-mi-928b30.jpg",
+      "image_alt": "Feed mill and pellet production line with hammer mill and mixer",
+      "extra_images": [],
+      "illustrative": false,
+      "contain": false,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need feed mill equipment. Please send the current price and available capacities.",
+      "status": "published"
+    },
+    {
+      "id": "hammer-mill",
+      "name": "Hammer mill",
+      "category": "Feed production",
+      "filter": "feed",
+      "description": "Electric hammer mill for grinding grain and feed ingredients down to the size your ration needs.",
+      "features": [
+        "Electric motor driven",
+        "For grain and feed grinding",
+        "Ask about available sizes"
+      ],
+      "image": "/assets/img/cream-electric-hammer-mill-with-blue-motor-and-discharge-pip-faf571.jpg",
+      "image_alt": "Cream electric hammer mill with blue motor and discharge pipe",
+      "extra_images": [],
+      "illustrative": false,
+      "contain": false,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need a hammer mill. Please send the current price and available sizes.",
+      "status": "published"
+    },
+    {
+      "id": "chaff-cutter",
+      "name": "Chaff cutter & feed crusher",
+      "category": "Feed production",
+      "filter": "feed",
+      "description": "Petrol-powered chaff cutter and feed crusher for cutting forage and crushing feed materials where mains power is limited.",
+      "features": [
+        "Petrol engine powered",
+        "Cuts chaff and crushes feed",
+        "Mobile unit on wheels"
+      ],
+      "image": "/assets/img/red-petrol-powered-chaff-cutter-and-feed-crusher-with-cyclon-e80eac.jpg",
+      "image_alt": "Red petrol-powered chaff cutter and feed crusher with cyclone outlet",
+      "extra_images": [],
+      "illustrative": false,
+      "contain": false,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need a chaff cutter and feed crusher. Please send the current price.",
+      "status": "published"
+    },
+    {
+      "id": "feed-mixers",
+      "name": "Feed mixers",
+      "category": "Feed production",
+      "filter": "feed",
+      "description": "Feed mixers for consistent rations, including locally fabricated units built for Nigerian farm conditions.",
+      "features": [
+        "Feed mixers",
+        "Local fabrication available",
+        "Matched to your output"
+      ],
+      "image": "/assets/img/locally-fabricated-feed-mill-with-mixing-hopper-installed-ou-3e676d.jpg",
+      "image_alt": "Locally fabricated feed mill with mixing hopper installed outdoors in Nigeria",
+      "extra_images": [],
+      "illustrative": false,
+      "contain": false,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need a feed mixer. Please send the current price.",
+      "status": "published"
+    },
+    {
+      "id": "chicken-pluckers",
+      "name": "Chicken pluckers",
+      "category": "Processing",
+      "filter": "processing",
+      "description": "Electric plucking machines that take the slow, labour-heavy work out of poultry processing.",
+      "features": [
+        "Stainless steel pluckers",
+        "Poultry processing equipment",
+        "Ask about processing setup"
+      ],
+      "image": "/assets/img/stainless-steel-electric-chicken-plucker-machine-ad46a1.jpg",
+      "image_alt": "Stainless steel electric chicken plucker machine",
+      "extra_images": [],
+      "illustrative": true,
+      "contain": true,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need a chicken plucker machine. Please send the current price.",
+      "status": "published"
+    },
+    {
+      "id": "drinkers-feeders",
+      "name": "Drinkers & feeders",
+      "category": "Poultry housing",
+      "filter": "poultry",
+      "description": "Drinking and feeding equipment that keeps water clean and feed wastage down across the flock.",
+      "features": [
+        "Automatic drinker lines",
+        "Feeder equipment",
+        "For broiler and layer houses"
+      ],
+      "image": "/assets/img/automatic-poultry-drinker-and-feeder-lines-installed-in-a-po-b78396.jpg",
+      "image_alt": "Automatic poultry drinker and feeder lines installed in a poultry house",
+      "extra_images": [],
+      "illustrative": true,
+      "contain": false,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need poultry drinkers and feeders. Please send the current price.",
+      "status": "published"
+    },
+    {
+      "id": "meat-bone-saw",
+      "name": "Meat & bone band saw",
+      "category": "Processing",
+      "filter": "processing",
+      "description": "Stainless steel band saw for cutting meat and bone cleanly in butcheries, processing rooms and frozen food businesses.",
+      "features": [
+        "Stainless steel work table",
+        "For meat and bone cutting",
+        "Tap the photos to see both angles"
+      ],
+      "image": "/assets/img/stainless-steel-meat-and-bone-band-saw-front-view-e681ad.jpg",
+      "image_alt": "Stainless steel meat and bone band saw, front view",
+      "extra_images": [
+        {
+          "src": "/assets/img/meat-and-bone-band-saw-side-view.jpg",
+          "alt": "Stainless steel meat and bone band saw, side view"
+        }
+      ],
+      "illustrative": false,
+      "contain": false,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need a meat and bone band saw. Please send the current price.",
+      "status": "published"
+    },
+    {
+      "id": "wood-chipper",
+      "name": "Wood chipper & shredder",
+      "category": "Processing & agro",
+      "filter": "processing",
+      "description": "Wheeled chipper and shredder for branches, farm waste and organic material, easy to move around the farm or yard.",
+      "features": [
+        "Wheeled, easy to move",
+        "Chips and shreds organic material",
+        "Tap the photos to see both angles"
+      ],
+      "image": "/assets/img/yellow-and-green-wheeled-wood-chipper-and-shredder-outdoor-v-e80c3d.jpg",
+      "image_alt": "Yellow and green wheeled wood chipper and shredder, outdoor view",
+      "extra_images": [
+        {
+          "src": "/assets/img/wood-chipper-shredder-electric-motor.jpg",
+          "alt": "Yellow and green wheeled wood chipper and shredder with electric motor"
+        }
+      ],
+      "illustrative": false,
+      "contain": false,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need a wood chipper and shredder. Please send the current price.",
+      "status": "published"
+    },
+    {
+      "id": "agro-processing",
+      "name": "Agro-processing machines",
+      "category": "Agro-processing",
+      "filter": "processing",
+      "description": "Threshers and food processing equipment for farms and agro businesses moving from raw produce to processed product.",
+      "features": [
+        "Threshing machines",
+        "Food processing equipment",
+        "Farm machinery supply"
+      ],
+      "image": "/assets/img/red-agro-processing-thresher-machine-with-petrol-engine-5e8d95.jpg",
+      "image_alt": "Red agro-processing thresher machine with petrol engine",
+      "extra_images": [],
+      "illustrative": false,
+      "contain": true,
+      "price_note": "Current price on request",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need agro-processing equipment. Please send the current price and what is available.",
+      "status": "published"
+    },
+    {
+      "id": "local-fabrication",
+      "name": "Local fabrication",
+      "category": "Fabrication",
+      "filter": "processing",
+      "description": "Food and poultry processing equipment fabricated locally, so the machine fits your space, your power supply and your workflow.",
+      "features": [
+        "Built to your specification",
+        "Stainless processing equipment",
+        "Maintenance support after sale"
+      ],
+      "image": "/assets/img/stainless-steel-poultry-processing-equipment-fabricated-loca-b0d3f8.jpg",
+      "image_alt": "Stainless steel poultry processing equipment fabricated locally",
+      "extra_images": [],
+      "illustrative": false,
+      "contain": false,
+      "price_note": "Priced to specification",
+      "cta_label": "Request price",
+      "whatsapp_text": "Hello Blu Geek Machines, I need locally fabricated processing equipment. Please tell me how to start.",
+      "status": "published"
+    },
+    {
+      "id": "complete-farm-setup",
+      "name": "Complete farm setup",
+      "category": "Turnkey",
+      "filter": "feed",
+      "description": "Planning a new poultry farm or feed business? Talk through the full equipment list before you spend, from housing to feed production.",
+      "features": [
+        "Equipment planning advice",
+        "Importation and supply",
+        "Installation and support"
+      ],
+      "image": "/assets/img/locally-fabricated-feed-mill-with-mixing-hopper-installed-ou-3e676d.jpg",
+      "image_alt": "Feed mill machinery installed and ready for use",
+      "extra_images": [],
+      "illustrative": false,
+      "contain": false,
+      "price_note": "Equipment guidance by phone",
+      "cta_label": "Talk to us",
+      "whatsapp_text": "Hello Blu Geek Machines, I am setting up a farm and need advice on equipment. Please guide me.",
+      "status": "published"
+    }
+  ]
+}
