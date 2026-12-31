@@ -145,13 +145,25 @@ nav.main a[aria-current="page"]{background:var(--navy);color:#fff}
 .hero-points li{display:flex;gap:8px;align-items:center}
 .hero-points svg{color:#7fd6a4;flex:none}
 @media(max-width:860px){
-  /* Text sits on the navy gradient; the operator photo shows in full below it */
-  .hero{background:linear-gradient(180deg,#062641 0%,var(--navy2) 100%)}
-  .hero-bg{top:auto;bottom:0;height:300px;object-position:50% 34%}
-  .hero-shade{background:linear-gradient(180deg,rgba(5,28,50,.97) 0%,rgba(5,28,50,.92) calc(100% - 315px),rgba(5,28,50,.24) calc(100% - 195px),rgba(242,106,27,.12) 100%)}
-  .hero-inner{padding-top:26px;padding-bottom:238px}
+  /* Full-bleed operator photo as the hero background. The navy-to-orange
+     gradient is light at the top so the operator stays clearly visible,
+     and deepens at the bottom where the headline, text and buttons sit
+     over the field, clear of the operator's face and body. Hero height
+     fits the first phone screen above the sticky Call/WhatsApp bar. */
+  .hero{height:clamp(480px,calc(100svh - 196px),620px)}
+  .hero-bg{inset:0;height:100%;object-position:50% 50%;
+    transform:scale(1.14) translateY(-2%);transform-origin:50% 18%}
+  .hero-shade{background:
+    linear-gradient(180deg,rgba(5,28,50,.32) 0%,rgba(5,28,50,.08) 26%,rgba(5,28,50,.50) 52%,rgba(5,28,50,.90) 78%,rgba(5,28,50,.96) 100%),
+    linear-gradient(0deg,rgba(242,106,27,.22) 0%,rgba(242,106,27,0) 42%)}
+  .hero-inner{height:100%;display:flex;flex-direction:column;justify-content:flex-end;
+    padding-top:20px;padding-bottom:24px}
+  .eyebrow{background:rgba(5,28,50,.58);border-color:rgba(255,255,255,.45);
+    font-size:.72rem;padding:6px 11px}
+  .hero h1{font-size:1.92rem;line-height:1.02;margin:11px 0 8px}
+  .hero p.sub{font-size:.98rem;line-height:1.45;margin-bottom:14px}
   .hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .hero-cta .btn{padding:12px 8px;font-size:.9rem;text-align:center}
+  .hero-cta .btn{padding:11px 6px;font-size:.88rem;text-align:center;white-space:nowrap;min-height:50px}
   .hero-points{display:none}
 }
 
@@ -175,12 +187,22 @@ html[data-route="home"] #blogView{display:none}
 .blog-hero h1 .hl{color:#ffb27a}
 .blog-hero p.intro{color:#e2eef8;font-size:1.1rem;margin:0 0 22px;max-width:36rem}
 @media(max-width:860px){
-  .blog-hero{background:linear-gradient(180deg,#062641 0%,var(--navy2) 100%)}
-  .blog-hero-bg{top:auto;bottom:0;height:280px;object-position:56% 50%}
-  .blog-hero-shade{background:linear-gradient(180deg,rgba(5,28,50,.97) 0%,rgba(5,28,50,.92) calc(100% - 295px),rgba(5,28,50,.24) calc(100% - 180px),rgba(242,106,27,.12) 100%)}
-  .blog-hero-inner{padding-top:28px;padding-bottom:218px}
-  .blog-hero h1{font-size:1.98rem;line-height:1.02}
-  .blog-hero p.intro{font-size:1rem}
+  /* Same full-bleed treatment as the home hero: operator photo fills the
+     hero, gradient light at the top and deep navy-to-orange at the bottom
+     where the headline, intro and buttons sit clear of the operator. */
+  .blog-hero{height:clamp(480px,calc(100svh - 196px),600px)}
+  .blog-hero-bg{inset:0;height:100%;object-position:50% 50%;
+    transform:scale(1.28) translateY(-11%);transform-origin:48% 32%}
+  .blog-hero-shade{background:
+    linear-gradient(180deg,rgba(5,28,50,.38) 0%,rgba(5,28,50,.10) 26%,rgba(5,28,50,.52) 54%,rgba(5,28,50,.91) 79%,rgba(5,28,50,.96) 100%),
+    linear-gradient(0deg,rgba(242,106,27,.22) 0%,rgba(242,106,27,0) 42%)}
+  .blog-hero-inner{height:100%;padding-top:16px;padding-bottom:24px}
+  .blog-hero-copy{display:flex;flex-direction:column;height:100%}
+  .blog-hero .crumbs{align-self:flex-start;margin:0 0 auto;background:rgba(5,28,50,.58);
+    border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 13px;color:#d7e6f4}
+  .blog-hero-copy .eyebrow{align-self:flex-start}
+  .blog-hero h1{font-size:1.92rem;line-height:1.02;margin:11px 0 8px}
+  .blog-hero p.intro{font-size:.98rem;line-height:1.45;margin-bottom:14px}
 }
 .blog-page{padding:52px 0 72px}
 .blog-listing-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
