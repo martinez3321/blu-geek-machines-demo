@@ -128,4 +128,12 @@
       var h=document.getElementById('articleTitle'); if(h) h.textContent=p.title;
     }).catch(function(){});
   }
+  var menuBtn=document.querySelector('.menu-btn');
+  var menu=document.getElementById('siteMenu');
+  if(menuBtn&&menu){
+    menuBtn.addEventListener('click',function(e){e.stopPropagation();var open=menu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open?'true':'false');menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');});
+    menu.addEventListener('click',function(e){if(e.target.closest('a')){menu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}});
+    document.addEventListener('click',function(e){if(!menu.contains(e.target)&&e.target!==menuBtn){menu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'){menu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}});
+  }
 })();

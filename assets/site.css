@@ -316,3 +316,12 @@ nav.main a[aria-current="page"]{color:var(--blue);font-weight:800}
 @media(max-width:860px){.hero h1,.page-hero h1,.blog-hero h1{font-size:2rem;line-height:1.08;letter-spacing:0}}
 .hero h1,.page-hero h1,.blog-hero h1{line-height:1.12;word-spacing:.08em}
 .hero h1 .line,.page-hero h1 .line,.blog-hero h1 .line{display:block;margin-bottom:.08em}
+
+/* Hamburger dropdown menu */
+header.site .wrap{position:relative;flex-wrap:nowrap}
+.menu-btn{margin-left:auto;width:48px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer}
+.menu-btn span{display:block;width:24px;height:3px;border-radius:3px;background:var(--navy)}
+nav.main{display:none;position:absolute;top:calc(100% + 8px);right:14px;z-index:60;width:min(260px,calc(100vw - 28px));flex-direction:column;gap:2px;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(5,28,50,.22)}
+nav.main.open{display:flex}
+nav.main a{display:block;padding:13px 14px;font-size:1rem;border-radius:10px}
+@media(max-width:860px){header.site .wrap{flex-wrap:nowrap}nav.main{order:initial;width:min(260px,calc(100vw - 28px));border-top:1px solid var(--line);padding:8px;justify-content:flex-start}nav.main a{padding:13px 14px;font-size:1rem}}
