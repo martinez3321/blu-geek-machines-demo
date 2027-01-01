@@ -81,7 +81,7 @@
 
   loadJSON('/content/settings.json').then(function(st){
     window.__BGM_WA = st.whatsapp_number || WA_FALLBACK;
-    document.querySelectorAll('[data-setting="address"]').forEach(function(el){el.textContent=st.address;});
+    document.querySelectorAll('[data-setting="address"]').forEach(function(el){var u='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(st.address);el.innerHTML='<a class="map-link" href="'+u+'" target="_blank" rel="noopener" aria-label="Get directions to Blu Geek Machines on Google Maps">'+esc(st.address)+' ↗</a>';});
     document.querySelectorAll('[data-setting="hours"]').forEach(function(el){el.textContent=st.hours;});
     document.querySelectorAll('[data-setting="phone_primary"]').forEach(function(el){el.textContent=st.phone_primary_display; el.href="tel:"+st.phone_primary_tel;});
     ['homepage_headline','homepage_intro'].forEach(function(k){
