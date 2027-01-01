@@ -128,6 +128,12 @@
       var h=document.getElementById('articleTitle'); if(h) h.textContent=p.title;
     }).catch(function(){});
   }
+  var mapUrl='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent('K3 Plaza, Opposite 7/eleven Restaurant, Apata, Ibadan, Oyo State, Nigeria');
+  document.querySelectorAll('span,p,div,li,address').forEach(function(el){
+    if(el.children.length===0 && el.textContent.indexOf('K3 Plaza')>-1){
+      el.innerHTML='<a class="map-link" href="'+mapUrl+'" target="_blank" rel="noopener" aria-label="Get directions to Blu Geek Machines on Google Maps">'+esc(el.textContent)+' ↗</a>';
+    }
+  });
   var menuBtn=document.querySelector('.menu-btn');
   var menu=document.getElementById('siteMenu');
   if(menuBtn&&menu){

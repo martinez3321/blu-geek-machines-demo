@@ -325,3 +325,5 @@ nav.main{display:none;position:absolute;top:calc(100% + 8px);right:14px;z-index:
 nav.main.open{display:flex}
 nav.main a{display:block;padding:13px 14px;font-size:1rem;border-radius:10px}
 @media(max-width:860px){header.site .wrap{flex-wrap:nowrap}nav.main{order:initial;width:min(260px,calc(100vw - 28px));border-top:1px solid var(--line);padding:8px;justify-content:flex-start}nav.main a{padding:13px 14px;font-size:1rem}}
+
+.map-link{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:700}
